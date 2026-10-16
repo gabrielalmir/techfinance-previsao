@@ -1,5 +1,7 @@
 # API de Previsão e Otimização
 
+> **Status:** Projeto acadêmico concluído. Este repositório é mantido como registro de estudo e não está em desenvolvimento ativo.
+
 Uma API para realizar previsões de séries temporais e otimizações.
 
 ## Descrição
